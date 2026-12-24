@@ -304,9 +304,7 @@
     const parts = [];
     for (const item of projectRoleRows(project)) {
       const role = item.rola ? await i18n.translate(item.rola) : "";
-      if (role && item.inni) parts.push(role + " (" + sharedRoleNote(item.inni) + ")");
-      else if (role) parts.push(role);
-      else if (item.inni) parts.push("(" + sharedRoleNote(item.inni) + ")");
+      if (role) parts.push(role);
     }
     return parts.join(", ");
   }

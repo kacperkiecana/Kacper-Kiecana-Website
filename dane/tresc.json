@@ -115,14 +115,412 @@
   ],
   "projekty": [
     {
+      "id": "projekt-1798127328576",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Studyjne nagranie fortepianu - Yehuda Prokopowicz",
+      "opis": "",
+      "udzial": "Asystent realizatora nagrania",
+      "role": [
+        {
+          "rola": "Asystent realizatora nagrania",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Mix",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Mastering",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Fortepian",
+          "osoba": "Yehuda Prokopowicz"
+        }
+      ],
+      "data": "czerwiec 2026",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798126618541",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Koncert Kompozytorów Koła Muzyki Filmowej 2026",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku (Jakub Kacysz), Realizacja nagrania (Jakub Kacysz), Mix (Jakub Kacysz), Mastering (Jakub Kacysz), Sceniczny (Jakub Kacysz, Piotr Wietrzyk, Miron Gomułka, Magdalena Signus, Kamila Stec)",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": "Jakub Kacysz"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": "Jakub Kacysz"
+        },
+        {
+          "rola": "Mix",
+          "inni": "Jakub Kacysz"
+        },
+        {
+          "rola": "Mastering",
+          "inni": "Jakub Kacysz"
+        },
+        {
+          "rola": "Sceniczny",
+          "inni": "Jakub Kacysz, Piotr Wietrzyk, Miron Gomułka, Magdalena Signus, Kamila Stec"
+        }
+      ],
+      "tworcy": [],
+      "data": "Listopad 2026",
+      "miejsce": "Kraków, Sala Koncertowa im. Krystyny Moszumańskiej-Nazar AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798126549462",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Koncert symfoniczny Koła Muzyki Filmowej 2026",
+      "opis": "",
+      "udzial": "Realizacja nagrania (Studenci Reżyserii dźwięku AMKP), Mix (Studenci Reżyserii dźwięku AMKP), Mastering (Studenci Reżyserii dźwięku AMKP)",
+      "role": [
+        {
+          "rola": "Realizacja nagrania",
+          "inni": "Studenci Reżyserii dźwięku AMKP"
+        },
+        {
+          "rola": "Mix",
+          "inni": "Studenci Reżyserii dźwięku AMKP"
+        },
+        {
+          "rola": "Mastering",
+          "inni": "Studenci Reżyserii dźwięku AMKP"
+        }
+      ],
+      "tworcy": [],
+      "data": "marzec 2026",
+      "miejsce": "Kraków, Sala koncertowa Filharmonii Krakowskiej",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798126451746",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Koncert symfoniczny Koła Muzyki Filmowej",
+      "opis": "",
+      "udzial": "Realizacja nagrania (Studenci Reżyserii dźwięku AMKP), Mix (Studenci Reżyserii dźwięku AMKP), Mastering (Studenci Reżyserii dźwięku AMKP)",
+      "role": [
+        {
+          "rola": "Realizacja nagrania",
+          "inni": "Studenci Reżyserii dźwięku AMKP"
+        },
+        {
+          "rola": "Mix",
+          "inni": "Studenci Reżyserii dźwięku AMKP"
+        },
+        {
+          "rola": "Mastering",
+          "inni": "Studenci Reżyserii dźwięku AMKP"
+        }
+      ],
+      "tworcy": [],
+      "data": "marzec 2025",
+      "miejsce": "Kraków, Sala koncertowa Filharmonii Krakowskiej",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798126242354",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Studyjne nagranie fortepianu - Miron Gomułka",
+      "opis": "<p>Nagrany utwór: Glassworks: opening - Philip Glass</p>",
+      "udzial": "Reżyseria dźwięku, Realizacja nagrania, Mix, Mastering",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": ""
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": ""
+        },
+        {
+          "rola": "Mix",
+          "inni": ""
+        },
+        {
+          "rola": "Mastering",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Fortepian",
+          "osoba": "Miron Gomułka"
+        }
+      ],
+      "data": "czerwiec 2026",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "https://on.soundcloud.com/esHtWzVn3ARxGUMDfB",
+      "linki": [
+        "https://on.soundcloud.com/esHtWzVn3ARxGUMDfB"
+      ],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798125974081",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Studyjne nagranie utworu \"Jajecznica\"",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku, Realizacja nagrania, Mix, Mastering",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": ""
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": ""
+        },
+        {
+          "rola": "Mix",
+          "inni": ""
+        },
+        {
+          "rola": "Mastering",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Asystent realizatora nagrania",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Asystent realizatora nagrania",
+          "osoba": "Magdalena Signus"
+        },
+        {
+          "rola": "Wokal",
+          "osoba": "Julia Dobrowolska"
+        },
+        {
+          "rola": "Fortepian",
+          "osoba": "Aleksander Łachacz"
+        },
+        {
+          "rola": "Perkusja",
+          "osoba": "Natalia Drozdowska"
+        },
+        {
+          "rola": "Gitara basowa",
+          "osoba": "Szymon Węglarz"
+        },
+        {
+          "rola": "Flet",
+          "osoba": "Hanna Krakowiak"
+        }
+      ],
+      "data": "lipiec 2026",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "https://on.soundcloud.com/YwpDIUeW7OlMuDIsxq",
+      "linki": [
+        "https://on.soundcloud.com/YwpDIUeW7OlMuDIsxq"
+      ],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798125815945",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Nagranie studyjne duetu J. Błachuta, J. Kukuczka",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku (Miron Gomułka), Realizacja nagrania (Miron Gomułka)",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": "Miron Gomułka"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": "Miron Gomułka"
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Mix",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Mastering",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Skrzypce",
+          "osoba": "Julia Błachuta"
+        },
+        {
+          "rola": "Fortepian",
+          "osoba": "Julia Kukuczka"
+        }
+      ],
+      "data": "listopad 2026",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798125655952",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Koncert Katedry Perkusji i muzyki współczesnej AMKP",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku, Realizacja nagrania, Mix, Mastering, Wideo",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": ""
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": ""
+        },
+        {
+          "rola": "Mix",
+          "inni": ""
+        },
+        {
+          "rola": "Mastering",
+          "inni": ""
+        },
+        {
+          "rola": "Wideo",
+          "inni": ""
+        }
+      ],
+      "tworcy": [],
+      "data": "styczeń 2026",
+      "miejsce": "Kraków, Sala Koncertowa im. Krystyny Moszumańskiej-Nazar AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798125379892",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Recital dyplomowy Mirona Gomułki",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku (Jakub Kacysz), Realizacja nagrania (Jakub Kacysz)",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": "Jakub Kacysz"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": "Jakub Kacysz"
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Mix",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Mastering",
+          "osoba": "Miron Gomułka"
+        }
+      ],
+      "data": "Czerwiec 2026",
+      "miejsce": "Kraków, Aula Florianka AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798125233835",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Koncert w Piwnicy Pod Baranami 04.03.2026 r.",
+      "opis": "",
+      "udzial": "Mix, Mastering",
+      "role": [
+        {
+          "rola": "Mix",
+          "inni": ""
+        },
+        {
+          "rola": "Mastering",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Realizacja nagrania",
+          "osoba": "Maciej Komosa, Olga Król"
+        },
+        {
+          "rola": "Perkusja",
+          "osoba": "Beniamin Gleń"
+        },
+        {
+          "rola": "Fortepian",
+          "osoba": "Jan Pałdyna"
+        },
+        {
+          "rola": "Kontrabas",
+          "osoba": "Bartłomiej Dudzik"
+        },
+        {
+          "rola": "Trąbka",
+          "osoba": "Jakub Soczek"
+        },
+        {
+          "rola": "Wokal",
+          "osoba": "Magdalena Gierek, Arkadiusz Obrzut"
+        }
+      ],
+      "data": "marzec 2026",
+      "miejsce": "Kraków, Piwnica Pod Baranami",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
       "id": "projekt-1798078289892",
       "zakladka": "zakladka-1798071447777",
       "tytul": "Film krótkometrażowy \"Romeo Cracks\"",
       "opis": "<p>Muzyka do filmu krótkometrażowego \"Romeo Cracks\" kompozycji Jeremiego Goraja.</p>",
-      "udzial": "Realizacja nagrań (Miron Gomułka), Mix (Miron Gomułka), Mastering (Miron Gomułka)",
+      "udzial": "Reżyseria dźwięku (Miron Gomułka), Realizacja nagrania (Miron Gomułka), Mix (Miron Gomułka), Mastering (Miron Gomułka)",
       "role": [
         {
-          "rola": "Realizacja nagrań",
+          "rola": "Reżyseria dźwięku",
+          "inni": "Miron Gomułka"
+        },
+        {
+          "rola": "Realizacja nagrania",
           "inni": "Miron Gomułka"
         },
         {
@@ -153,7 +551,7 @@
         }
       ],
       "data": "maj 2026",
-      "miejsce": "Kraków, Studio A12 ,AMKP",
+      "miejsce": "Kraków, Studio A12, AMKP",
       "link": "https://open.spotify.com/intl-pl/album/4CaqNLq4OcMu6Sma1tKkgT?si=ms6wqnpXSn2e-8PYauUWDQ",
       "linki": [
         "https://open.spotify.com/intl-pl/album/4CaqNLq4OcMu6Sma1tKkgT?si=ms6wqnpXSn2e-8PYauUWDQ"
@@ -224,7 +622,7 @@
       "zakladka": "zakladka-1798071447777",
       "tytul": "Film krótkometrażowy \"Stupor\"",
       "opis": "<p>Muzyka do filmu krótkometrażowego \"Stupor\" kompozycji Wojciecha Szarego oraz Bartosza Sowy.</p>",
-      "udzial": "Realizacja nagrań (Miron Gomułka), Mix, Mastering",
+      "udzial": "Reżyseria dźwięku (Miron Gomułka), Realizacja nagrania (Miron Gomułka), Mix, Mastering",
       "data": "marzec/kwiecień 2026",
       "miejsce": "Kraków, Studio A12, AMKP",
       "link": "https://on.soundcloud.com/GSNdPHVBJULZrFaNpV",
@@ -234,7 +632,11 @@
       "przypiety": true,
       "role": [
         {
-          "rola": "Realizacja nagrań",
+          "rola": "Reżyseria dźwięku",
+          "inni": "Miron Gomułka"
+        },
+        {
+          "rola": "Realizacja nagrania",
           "inni": "Miron Gomułka"
         },
         {
