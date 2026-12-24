@@ -222,6 +222,7 @@ body.home .hero-copy {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
+  min-width: 0;
   padding: 10vh 7vw 9vh 5vw;
   transform: translateY(var(--hero-copy-shift, 0px));
   transition: transform 0.2s linear;
@@ -234,6 +235,20 @@ body.home .hero h1 {
 
 body.home .hero-copy .eyebrow {
   display: block;
+}
+
+body.home .hero.is-text-only {
+  grid-template-columns: 1fr;
+  min-height: auto;
+}
+
+body.home .hero.is-text-only .hero-copy {
+  max-width: 52rem;
+  padding: 14vh 7vw 10vh;
+}
+
+body.home .hero.is-text-only h1 {
+  max-width: 100%;
 }
 
 body.home .band {
@@ -1540,6 +1555,10 @@ body.is-ready main {
 
   body.home .hero-copy .eyebrow {
     display: block;
+  }
+
+  body.home .hero.is-text-only .hero-copy {
+    padding: 12vh 20px 8vh;
   }
 
   body.home .home-section-head {

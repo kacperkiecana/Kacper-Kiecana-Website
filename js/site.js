@@ -958,6 +958,7 @@
   function renderHeroPhotos() {
     const gallery = document.querySelector("[data-hero-zdjecia]");
     const wave = document.querySelector(".hero-wave");
+    const hero = document.querySelector(".hero");
     if (heroTimer) {
       clearInterval(heroTimer);
       heroTimer = null;
@@ -967,12 +968,15 @@
     gallery.replaceChildren();
     if (!photos.length) {
       gallery.hidden = true;
-      if (wave) wave.hidden = false;
+      gallery.classList.remove("is-ready");
+      if (wave) wave.hidden = true;
+      if (hero) hero.classList.add("is-text-only");
       return;
     }
     gallery.hidden = false;
     gallery.classList.add("is-ready");
     if (wave) wave.hidden = true;
+    if (hero) hero.classList.remove("is-text-only");
     photos.forEach((src, index) => {
       const img = document.createElement("img");
       img.src = src;
