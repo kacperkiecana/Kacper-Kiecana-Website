@@ -9,6 +9,11 @@
     ],
     "zdjecia": []
   },
+  "podpisy": {
+    "portfolio": "Moje dotychczasowe projekty!",
+    "sprzet": "Programy i sprzęt, na których pracuję.",
+    "kontakt": "Napisz do mnie albo znajdź mnie w sieci!"
+  },
   "kontakt": {
     "pozycje": [
       {
@@ -114,6 +119,104 @@
     }
   ],
   "projekty": [
+    {
+      "id": "projekt-1798130107054",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Studyjne nagranie zespołu jazzowego",
+      "opis": "<p><br></p>",
+      "udzial": "Asystent realizatora nagrania",
+      "role": [
+        {
+          "rola": "Asystent realizatora nagrania",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Kompozytor",
+          "osoba": "Jeremi Goraj"
+        },
+        {
+          "rola": "Fortepian",
+          "osoba": "Jeremi Goraj"
+        },
+        {
+          "rola": "Perkusja",
+          "osoba": "Jakub Olma"
+        },
+        {
+          "rola": "Kontrabas",
+          "osoba": "Bartłomiej Dudzik"
+        },
+        {
+          "rola": "Reżyser dźwięku",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "osoba": "Miron Gomułka"
+        }
+      ],
+      "data": "czerwiec 2026",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798130007395",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Studyjne nagranie utworu MAGDY SIGNUSSSS",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku, Asystent realizatora nagrania",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": ""
+        },
+        {
+          "rola": "Asystent realizatora nagrania",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Realizacja nagrania",
+          "osoba": "Magdalena Signus"
+        },
+        {
+          "rola": "Asystent realizatora nagrania",
+          "osoba": "Miron Gomułka"
+        },
+        {
+          "rola": "Wokal",
+          "osoba": "Julia Dobrowolska"
+        },
+        {
+          "rola": "Fortepian",
+          "osoba": "Aleksander Łachacz"
+        },
+        {
+          "rola": "Perkusja",
+          "osoba": "Natalia Drozdowska"
+        },
+        {
+          "rola": "Gitara basowa",
+          "osoba": "Szymon Węglarz"
+        },
+        {
+          "rola": "Flet",
+          "osoba": "Hanna Krakowiak"
+        }
+      ],
+      "data": "lipiec 2026",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
     {
       "id": "projekt-1798127328576",
       "zakladka": "zakladka-1798071447777",
@@ -222,7 +325,7 @@
     {
       "id": "projekt-1798126451746",
       "zakladka": "zakladka-1798071447777",
-      "tytul": "Koncert symfoniczny Koła Muzyki Filmowej",
+      "tytul": "Koncert symfoniczny Koła Muzyki Filmowej 2025",
       "opis": "",
       "udzial": "Realizacja nagrania (Studenci Reżyserii dźwięku AMKP), Mix (Studenci Reżyserii dźwięku AMKP), Mastering (Studenci Reżyserii dźwięku AMKP)",
       "role": [
@@ -566,7 +669,7 @@
       "zakladka": "zakladka-1798071430860",
       "tytul": "Gra komputerowa \"Borrowed Paws\"",
       "opis": "<p><strong>Gatunek</strong> — zagadko-skradanka z małymi, otwartymi poziomami i kilkoma sposobami na rozegranie napadu</p><p><strong>Silnik</strong> — Godot 4.7 - GDScript</p><p><strong>Klimat</strong> — bajkowy kryminał w nocnej makiecie z malowanego drewna, filcu itp.</p><p><strong>O grze</strong> — Gracz gra szopem, który potrafi <strong>przejmować ciała innych zwierząt</strong>. Obserwujesz patrole, podsłuchujesz rozmowy, a potem kombinujesz, jak ukraść łup. Gatunek zwierzęcia daje ci konkretne zdolności, takie jak wspinaczka czy szarża, a rola decyduje, gdzie możesz wejść i jakie prośby zabrzmią wiarygodnie. Każdy napad ma własną obsadę. <strong>Szop i kot</strong>, twój wspólnik, są stałymi bohaterami.</p><p><br>\n<strong>Główne mechaniki:</strong><br></p><ul><li><strong>Rutyny NPC</strong> — mieszkańcy chodzą własnymi trasami, rozmawiają i wykonują swoje obowiązki. Możesz ich obserwować, żeby znaleźć moment, w którym dwie postacie się miną albo strażnik odejdzie od pilnowanego miejsca.</li><li><strong>Przejmowanie ciał</strong> — podchodzisz do zwierzaka i przejmujesz nad nim kontrolę. Możesz wtedy użyć jego zdolności i uprawnień. Poprzednie ciało zostawiasz w miejscu, w którym je opuściłeś.</li><li><strong>Rozkazy</strong> — przed zmianą ciała możesz dać postaci jedno zadanie. Ma podejść i zaczekać, dostarczyć przedmiot albo zająć kogoś rozmową. Widzisz cel i trasę. Pomocnik rusza, gdy oddasz mu kontrolę, a ty możesz w tym czasie działać innym ciałem. Ponowne przejęcie przerywa zadanie.</li><li><strong>Dialogi</strong> — pytaniem możesz zdobyć informację, a prośbą wpłynąć na zachowanie NPC. Ta sama prośba może skłonić strażnika do odejścia z posterunku albo wzbudzić jego podejrzenia. Liczy się to, kto z nim rozmawia, co już widział i czy trwa alarm.</li></ul>\n<strong>Straż pamięta, kogo widziała przy kradzieży.</strong> Możesz schować łup, za osłoną zmienić ciało i zostawić pościg przy poprzednim sprawcy. Jeśli ktoś zobaczy przejęcie albo zauważy zdobycz w twoich łapach, nowa postać też może zostać rozpoznana. Alarm dalej trwa, więc czasem trzeba szukać bocznego wyjścia. <strong>Łup trzeba fizycznie przenieść lub przekazać</strong>, a na koniec odzyskać ciało szopa i dostarczyć zdobycz kotu.<br><br><p>\nMiędzy napadami wracasz do <strong>kryjówki kota</strong>. Na mapie masz kilka skoków do wyboru, a <strong>niektóre łupy dają tropy do kolejnych</strong>. Czasem znak na odzyskanym przedmiocie prowadzi do nowego miejsca, a wpis w skradzionej księdze odsłania kawałek historii. Sam wybierasz, za którym tropem pójść, więc kolejność napadów i odkrywania fabuły może się różnić.<strong><br></strong></p><p><strong>Przed skokiem wybierasz, w czym kot ma ci pomóc.</strong> Możesz poprosić go o jedną wskazówkę, na przykład o porę dostawy, albo zlecić mu przygotowanie czegoś na miejscu. Może podrzucić pustą skrzynię do fortelu lub umówić się z tobą na odbiór przy bocznym wyjściu.</p><p><i>Opis gry stworzony przez Miłosza Kospina.</i></p>",
-      "udzial": "Reżyser dźwięku, Kompozytor",
+      "udzial": "Reżyseria dźwięku, Kompozycja muzyki",
       "data": "W trakcie",
       "miejsce": "Kraków",
       "link": "",
@@ -578,11 +681,11 @@
       "przypiety": false,
       "role": [
         {
-          "rola": "Reżyser dźwięku",
+          "rola": "Reżyseria dźwięku",
           "inni": ""
         },
         {
-          "rola": "Kompozytor",
+          "rola": "Kompozycja muzyki",
           "inni": ""
         }
       ],
@@ -594,7 +697,7 @@
       "zakladka": "zakladka-1798071430860",
       "tytul": "Gra komputerowa \"kkmm\"",
       "opis": "<b>Gatunek</b>: Souls-like",
-      "udzial": "Reżyser dźwięku, Kompozytor",
+      "udzial": "Reżyseria dźwięku, Kompozycja muzyki",
       "data": "W trakcie",
       "miejsce": "Kraków",
       "link": "",
@@ -606,11 +709,11 @@
       "przypiety": true,
       "role": [
         {
-          "rola": "Reżyser dźwięku",
+          "rola": "Reżyseria dźwięku",
           "inni": ""
         },
         {
-          "rola": "Kompozytor",
+          "rola": "Kompozycja muzyki",
           "inni": ""
         }
       ],

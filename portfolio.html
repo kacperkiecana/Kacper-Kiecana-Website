@@ -31,7 +31,7 @@
     <main class="page page-wide">
       <p class="eyebrow" data-i18n="portfolio.eyebrow">Realizacje</p>
       <h1 data-i18n="portfolio.title">Portfolio</h1>
-      <p class="page-lead" data-i18n="portfolio.lead">Wybrane prace z opisem i zdjęciami.</p>
+      <p class="page-lead" data-page-lead="portfolio">Wybrane prace z opisem i zdjęciami.</p>
       <div class="portfolio-tabs" data-zakladki></div>
       <div class="portfolio-tools" data-portfolio-tools>
         <label>
@@ -45,6 +45,13 @@
             <option value="najstarsze" data-i18n="portfolio.oldest">Od najstarszych</option>
           </select>
         </label>
+        <div class="portfolio-view">
+          <span data-i18n="portfolio.view">Widok</span>
+          <div class="portfolio-view-buttons" role="group" data-i18n-aria="portfolio.view" aria-label="Widok">
+            <button type="button" data-widok="kafelki" data-i18n="portfolio.tiles" aria-pressed="true">Kafelki</button>
+            <button type="button" data-widok="lista" data-i18n="portfolio.list" aria-pressed="false">Lista</button>
+          </div>
+        </div>
       </div>
       <div class="projects" data-projekty></div>
     </main>

@@ -5,9 +5,11 @@
   let projekty = [];
   let sprzet = [];
   let zakladki = [];
+  let podpisy = {};
   let aktywnaZakladka = "wszystko";
   let aktywnaRola = "";
   let sortowanie = "najnowsze";
+  let widok = "kafelki";
   let renderId = 0;
   let heroTimer = null;
 
@@ -19,11 +21,15 @@
     projekty = Array.isArray(data.projekty) ? data.projekty : [];
     sprzet = Array.isArray(data.sprzet) ? data.sprzet : [];
     zakladki = Array.isArray(data.zakladki) ? data.zakladki : [];
+    podpisy = data.podpisy && typeof data.podpisy === "object" ? data.podpisy : {};
     const params = new URLSearchParams(location.search);
     const requestedTab = params.get("zakladka");
     aktywnaZakladka = zakladki.some((tab) => tab.id === requestedTab) ? requestedTab : "wszystko";
     aktywnaRola = params.get("rola") || "";
     sortowanie = params.get("sort") === "najstarsze" ? "najstarsze" : "najnowsze";
+    const requestedView = params.get("widok");
+    if (requestedView === "lista" || requestedView === "kafelki") widok = requestedView;
+    else widok = localStorage.getItem("portfolio-widok") === "lista" ? "lista" : "kafelki";
   } catch (error) {
     profil = {};
   }
@@ -54,17 +60,41 @@
     renderHeroPhotos();
 
     const lead = document.querySelector("[data-lead]");
-    if (lead && profil.lead) {
-      const html = await translateHtml(profil.lead);
-      if (id !== renderId) return;
-      lead.innerHTML = html;
+    if (lead) {
+      if (profil.lead) {
+        const html = await translateHtml(profil.lead);
+        if (id !== renderId) return;
+        lead.innerHTML = html;
+      } else {
+        lead.replaceChildren();
+      }
     }
 
     const about = document.querySelector("[data-about]");
-    if (about && Array.isArray(profil.oMnie)) {
-      const html = await translateHtml(profil.oMnie);
-      if (id !== renderId) return;
-      about.innerHTML = html;
+    if (about) {
+      if (Array.isArray(profil.oMnie) && profil.oMnie.length) {
+        const html = await translateHtml(profil.oMnie);
+        if (id !== renderId) return;
+        about.innerHTML = html;
+      } else {
+        about.replaceChildren();
+      }
+    }
+
+    const pageLead = document.querySelector("[data-page-lead]");
+    if (pageLead) {
+      const key = pageLead.getAttribute("data-page-lead");
+      const source = Object.prototype.hasOwnProperty.call(podpisy, key)
+        ? String(podpisy[key] || "").trim()
+        : pageLead.textContent.trim();
+      if (source) {
+        pageLead.hidden = false;
+        pageLead.textContent = await i18n.translate(source);
+        if (id !== renderId) return;
+      } else {
+        pageLead.hidden = true;
+        pageLead.textContent = "";
+      }
     }
 
     const mail = document.querySelector("[data-mail]");
@@ -130,11 +160,23 @@
         syncPortfolioUrl();
         render();
       };
+      tools.querySelectorAll("[data-widok]").forEach((button) => {
+        const value = button.getAttribute("data-widok") === "lista" ? "lista" : "kafelki";
+        button.classList.toggle("is-on", widok === value);
+        button.setAttribute("aria-pressed", String(widok === value));
+        button.onclick = () => {
+          widok = value;
+          localStorage.setItem("portfolio-widok", widok);
+          syncPortfolioUrl();
+          render();
+        };
+      });
     }
 
     const projectsRoot = document.querySelector("[data-projekty]");
     if (projectsRoot) {
       projectsRoot.replaceChildren();
+      projectsRoot.classList.toggle("is-list", widok === "lista");
       const visible = visibleProjects();
       if (!visible.length) {
         const empty = document.createElement("p");
@@ -410,6 +452,8 @@
     else url.searchParams.delete("rola");
     if (sortowanie === "najstarsze") url.searchParams.set("sort", "najstarsze");
     else url.searchParams.delete("sort");
+    if (widok === "lista") url.searchParams.set("widok", "lista");
+    else url.searchParams.delete("widok");
     history.replaceState(null, "", url);
   }
 

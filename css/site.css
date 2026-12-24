@@ -706,6 +706,33 @@ h3 {
   font: inherit;
 }
 
+.portfolio-view {
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.portfolio-view-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.portfolio-view button {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  padding: 8px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.portfolio-view button.is-on,
+.portfolio-view button:hover {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+
 .projects {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1623,8 +1650,14 @@ body.is-ready main {
 
   .portfolio-tools,
   .portfolio-tools label,
-  .portfolio-tools select {
+  .portfolio-tools select,
+  .portfolio-view,
+  .portfolio-view-buttons {
     width: 100%;
+  }
+
+  .portfolio-view button {
+    flex: 1;
   }
 
   .home-section {
@@ -1639,6 +1672,43 @@ body.is-ready main {
 
   .foot {
     flex-direction: column;
+  }
+}
+
+.projects.is-list {
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.projects.is-list .project-preview {
+  grid-template-columns: 168px minmax(0, 1fr);
+  align-items: center;
+  gap: 6px 20px;
+}
+
+.projects.is-list .project-media {
+  grid-row: 1 / span 3;
+}
+
+.projects.is-list .project-preview img,
+.projects.is-list .project-preview video,
+.projects.is-list .preview-empty {
+  aspect-ratio: 16 / 10;
+}
+
+.projects.is-list .project-preview h2 {
+  font-size: 1.35rem;
+}
+
+@media (max-width: 740px) {
+  .projects.is-list .project-preview {
+    grid-template-columns: 108px minmax(0, 1fr);
+    gap: 4px 14px;
+    padding: 10px;
+  }
+
+  .projects.is-list .project-preview h2 {
+    font-size: 1.15rem;
   }
 }
 

@@ -80,6 +80,7 @@
   });
   document.getElementById("przypiety").addEventListener("change", onPinToggle);
   document.getElementById("pin-swap-cancel").addEventListener("click", cancelPinSwap);
+  document.getElementById("copy-project").addEventListener("click", copyProject);
   document.getElementById("delete-project").addEventListener("click", deleteProject);
   document.getElementById("photos").addEventListener("change", uploadPhotos);
   document.getElementById("start-photos").addEventListener("change", uploadStartPhotos);
@@ -243,8 +244,10 @@
     data.projekty.forEach(normalizeProject);
     data.kontakt = normalizeKontakt(data.kontakt);
     if (!Array.isArray(data.profil.zdjecia)) data.profil.zdjecia = [];
+    if (!data.podpisy || typeof data.podpisy !== "object") data.podpisy = {};
     currentTab = data.zakladki[0] ? data.zakladki[0].id : null;
     fillStart();
+    fillLeads();
     renderContact();
     renderGear();
     renderTabs();
@@ -269,6 +272,13 @@
     document.getElementById("lead").innerHTML = Format.toEditorHtml(data.profil.lead || "");
     document.getElementById("o-mnie").innerHTML = Format.toEditorHtml(data.profil.oMnie || []);
     renderStartPhotos();
+  }
+
+  function fillLeads() {
+    const podpisy = data.podpisy || {};
+    document.getElementById("portfolio-podpis").value = podpisy.portfolio || "";
+    document.getElementById("sprzet-podpis").value = podpisy.sprzet || "";
+    document.getElementById("kontakt-podpis").value = podpisy.kontakt || "";
   }
 
   function renderStartPhotos() {
@@ -397,6 +407,11 @@
     data.profil.rola = document.getElementById("rola").value.trim();
     data.profil.lead = Format.sanitize(document.getElementById("lead").innerHTML);
     data.profil.oMnie = [Format.sanitize(document.getElementById("o-mnie").innerHTML)].filter(Boolean);
+    data.podpisy = {
+      portfolio: document.getElementById("portfolio-podpis").value.trim(),
+      sprzet: document.getElementById("sprzet-podpis").value.trim(),
+      kontakt: document.getElementById("kontakt-podpis").value.trim(),
+    };
     data.kontakt = {
       pozycje: [...document.querySelectorAll("#kontakt-list .contact-item")].map((box, index) => ({
         id: (data.kontakt.pozycje[index] && data.kontakt.pozycje[index].id) || "kontakt-" + Date.now() + "-" + index,
@@ -557,6 +572,63 @@
     renderProjects();
   }
 
+  async function copyProject() {
+    const source = currentProject();
+    if (!source) return;
+    readProjectForm(source);
+    const id = "projekt-" + Date.now();
+    const copy = {
+      id,
+      zakladka: source.zakladka || currentTab,
+      tytul: source.tytul ? source.tytul + " (kopia)" : "",
+      opis: source.opis || "",
+      udzial: source.udzial || "",
+      role: (source.role || []).map((item) => ({ rola: item.rola || "", inni: item.inni || "" })),
+      tworcy: (source.tworcy || []).map((item) => ({ rola: item.rola || "", osoba: item.osoba || "" })),
+      data: source.data || "",
+      miejsce: source.miejsce || "",
+      link: source.link || "",
+      linki: [...(source.linki || [])],
+      zdjecia: [],
+      przypiety: false,
+    };
+    if (!copy.role.length) copy.role = [{ rola: "", inni: "" }];
+    if (!copy.linki.length) copy.linki = [""];
+    data.projekty.unshift(copy);
+    currentTab = copy.zakladka || currentTab;
+    openProject(id);
+    let photosOk = true;
+    for (const src of source.zdjecia || []) {
+      try {
+        const fileResponse = await fetch(src);
+        if (!fileResponse.ok) throw new Error("plik");
+        const blob = await fileResponse.blob();
+        const filename = src.split("/").pop() || "zdjecie.jpg";
+        const response = await api("/api/zdjecie?projekt=" + encodeURIComponent(id), {
+          method: "POST",
+          headers: {
+            "Content-Type": blob.type || "application/octet-stream",
+            "X-Filename": filename,
+          },
+          body: blob,
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.blad || "plik");
+        copy.zdjecia.push(result.sciezka);
+      } catch (error) {
+        photosOk = false;
+      }
+    }
+    renderPhotos(copy);
+    const saved = await saveAll();
+    if (!saved) return;
+    setStatus(
+      photosOk
+        ? "Skopiowano projekt. Zmień szczegóły i zapisz, jeśli coś poprawisz."
+        : "Projekt skopiowany, ale nie udało się skopiować wszystkich zdjęć.",
+    );
+  }
+
   function openProject(id) {
     currentId = id;
     const project = data.projekty.find((item) => item.id === id);
@@ -685,14 +757,20 @@
     await saveAll();
   }
 
+  function photoUsedElsewhere(src, projectId) {
+    return data.projekty.some((project) => project.id !== projectId && (project.zdjecia || []).includes(src));
+  }
+
   async function removePhoto(src) {
     const project = currentProject();
     if (!project) return;
-    await api("/api/zdjecie/usun", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ sciezka: src }),
-    });
+    if (!photoUsedElsewhere(src, project.id)) {
+      await api("/api/zdjecie/usun", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ sciezka: src }),
+      });
+    }
     project.zdjecia = project.zdjecia.filter((item) => item !== src);
     renderPhotos(project);
     await saveAll();
@@ -703,6 +781,7 @@
     if (!project) return;
     if (!confirm("Usunąć ten projekt z portfolio?")) return;
     for (const src of project.zdjecia || []) {
+      if (photoUsedElsewhere(src, project.id)) continue;
       await api("/api/zdjecie/usun", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -725,6 +804,7 @@
     });
     const result = await response.json();
     setStatus(response.ok ? "Zapisane." : result.blad || "Nie udało się zapisać.");
+    return response.ok;
   }
 
   function normalizeProject(project) {
@@ -795,19 +875,56 @@
       const box = document.createElement("div");
       box.className = "role-item";
       box.innerHTML = `
+        <button type="button" class="role-drag" aria-label="Przeciągnij, żeby zmienić kolejność">⋮⋮</button>
         <label>Rola <input data-role placeholder="np. Reżyser dźwięku" /></label>
         <label>Osoby, które też to robiły <input data-role-others placeholder="np. Jan Kowalski, Anna Nowak" /></label>
         <button type="button" class="danger">Usuń</button>
       `;
       box.querySelector("[data-role]").value = item.rola || "";
       box.querySelector("[data-role-others]").value = item.inni || "";
-      box.querySelector("button").addEventListener("click", () => {
+      box.querySelector(".danger").addEventListener("click", () => {
         readProjectForm(project);
         project.role.splice(index, 1);
         if (!project.role.length) project.role = [{ rola: "", inni: "" }];
         renderRoles(project);
       });
       root.append(box);
+    });
+    bindRoleDrag(root);
+  }
+
+  function bindRoleDrag(root) {
+    let dragItem = null;
+    root.querySelectorAll(".role-drag").forEach((handle) => {
+      handle.addEventListener("pointerdown", (event) => {
+        if (event.button !== 0) return;
+        event.preventDefault();
+        dragItem = handle.closest(".role-item");
+        dragItem.classList.add("is-dragging");
+        handle.setPointerCapture(event.pointerId);
+      });
+      handle.addEventListener("pointermove", (event) => {
+        if (!dragItem) return;
+        const over = document.elementFromPoint(event.clientX, event.clientY);
+        const target = over && over.closest("#role-list .role-item");
+        root.querySelectorAll(".role-item").forEach((item) => {
+          item.classList.toggle("is-over", Boolean(target && item === target && item !== dragItem));
+        });
+        if (!target || target === dragItem) return;
+        const rect = target.getBoundingClientRect();
+        const before = event.clientY < rect.top + rect.height / 2;
+        root.insertBefore(dragItem, before ? target : target.nextSibling);
+      });
+      const finish = () => {
+        if (!dragItem) return;
+        dragItem.classList.remove("is-dragging");
+        root.querySelectorAll(".role-item").forEach((item) => item.classList.remove("is-over"));
+        dragItem = null;
+        const project = currentProject();
+        if (project) readProjectForm(project);
+      };
+      handle.addEventListener("pointerup", finish);
+      handle.addEventListener("pointercancel", finish);
     });
   }
 

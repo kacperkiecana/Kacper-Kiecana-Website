@@ -89,6 +89,9 @@
       </section>
 
       <section class="view" data-panel="kontakt" hidden>
+        <label>Podpis pod nagłówkiem
+          <textarea id="kontakt-podpis" rows="3"></textarea>
+        </label>
         <p class="hint">Dodaj dowolne pozycje: mail, telefon, LinkedIn, Instagram, SoundCloud albo inną stronę. Puste pozycje nie pojawią się na stronie.</p>
         <div id="kontakt-list"></div>
         <button type="button" class="ghost" id="add-contact">Dodaj pozycję</button>
@@ -96,12 +99,19 @@
       </section>
 
       <section class="view" data-panel="sprzet" hidden>
+        <label>Podpis pod nagłówkiem
+          <textarea id="sprzet-podpis" rows="3"></textarea>
+        </label>
         <div id="sprzet-list"></div>
         <button type="button" class="ghost" id="add-group">Dodaj grupę</button>
         <button type="button" class="save" data-save>Zapisz sprzęt</button>
       </section>
 
       <section class="view" data-panel="portfolio" hidden>
+        <label>Podpis pod nagłówkiem
+          <textarea id="portfolio-podpis" rows="3"></textarea>
+        </label>
+        <button type="button" class="save" data-save>Zapisz podpis</button>
         <div class="tab-editor">
           <div id="tab-list" class="tab-list"></div>
           <div class="tab-actions">
@@ -146,7 +156,7 @@
             </div>
             <div class="editor-field">
               <p class="field-label">Mój udział w projekcie</p>
-              <p class="hint">Jeśli tę rolę wykonywałeś z kimś jeszcze, dopisz te osoby obok. Na stronie pojawi się dopisek „wspólnie z”, żeby było jasne, że one też to robiły.</p>
+              <p class="hint">Jeśli tę rolę wykonywałeś z kimś jeszcze, dopisz te osoby obok. Na stronie pojawi się dopisek „wspólnie z”, żeby było jasne, że one też to robiły. Żeby zmienić kolejność, złap uchwyt po lewej i przeciągnij rolę w inne miejsce.</p>
               <div id="role-list" class="stack-list"></div>
               <button type="button" class="ghost" id="add-role">Dodaj rolę</button>
             </div>
@@ -171,6 +181,7 @@
             </div>
             <div class="form-actions">
               <button type="submit" class="save">Zapisz projekt</button>
+              <button type="button" class="ghost" id="copy-project">Kopiuj projekt</button>
               <button type="button" class="danger" id="delete-project">Usuń projekt</button>
             </div>
           </form>

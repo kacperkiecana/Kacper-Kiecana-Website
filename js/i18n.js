@@ -15,7 +15,6 @@ window.I18N = (function () {
       "home.about": "O mnie",
       "portfolio.eyebrow": "Realizacje",
       "portfolio.title": "Portfolio",
-      "portfolio.lead": "Wybrane prace z opisem i zdjęciami.",
       "portfolio.empty": "Realizacje pojawią się tutaj.",
       "portfolio.tabEmpty": "W tej zakładce nie ma jeszcze projektów.",
       "portfolio.all": "Wszystko",
@@ -24,13 +23,14 @@ window.I18N = (function () {
       "portfolio.sort": "Sortowanie",
       "portfolio.newest": "Od najnowszych",
       "portfolio.oldest": "Od najstarszych",
+      "portfolio.view": "Widok",
+      "portfolio.tiles": "Kafelki",
+      "portfolio.list": "Lista",
       "portfolio.filterEmpty": "Brak projektów dla wybranych filtrów.",
       "gear.eyebrow": "Warsztat",
       "gear.title": "Oprogramowanie i sprzęt",
-      "gear.lead": "Programy i sprzęt, na których pracuję przy nagraniach.",
       "contact.eyebrow": "Kraków",
       "contact.title": "Kontakt",
-      "contact.lead": "Napisz albo znajdź mnie w sieci.",
       "project.role": "Mój udział w projekcie:",
       "project.shared": "wspólnie z",
       "project.creators": "Twórcy:",
@@ -56,7 +56,6 @@ window.I18N = (function () {
       "home.about": "About",
       "portfolio.eyebrow": "Work",
       "portfolio.title": "Portfolio",
-      "portfolio.lead": "Selected work, with notes and images.",
       "portfolio.empty": "Work will appear here.",
       "portfolio.tabEmpty": "There are no projects in this section yet.",
       "portfolio.all": "All",
@@ -65,13 +64,14 @@ window.I18N = (function () {
       "portfolio.sort": "Sort",
       "portfolio.newest": "Newest first",
       "portfolio.oldest": "Oldest first",
+      "portfolio.view": "View",
+      "portfolio.tiles": "Tiles",
+      "portfolio.list": "List",
       "portfolio.filterEmpty": "No projects match the selected filters.",
       "gear.eyebrow": "Studio",
       "gear.title": "Software and gear",
-      "gear.lead": "The software and gear I use for recordings.",
       "contact.eyebrow": "Kraków",
       "contact.title": "Contact",
-      "contact.lead": "Write, or find me online.",
       "project.role": "My role on the project:",
       "project.shared": "together with",
       "project.creators": "Credits:",
@@ -89,16 +89,6 @@ window.I18N = (function () {
 
   const MANUAL = {
     "Reżyseria dźwięku": "Sound direction",
-    "Nagrywam, aranżuję i układam dźwięk. Gram na fortepianie i perkusji.":
-      "I record, arrange, and shape sound. I play piano and drums.",
-    "Gram w zespole Studio pod Lupą i w orkiestrze dętej. Zajmuję się nagraniem, aranżacją, reżyserią dźwięku i montażem.":
-      "I play with the band Studio pod Lupą and in a brass orchestra. I work on recording, arrangement, sound direction, and editing.",
-    "Osobno pracuję przy instalacjach sanitarnych.":
-      "I also work on sanitary installations.",
-    "Dźwięk i obraz": "Sound and picture",
-    "Projekty": "Projects",
-    "Oprogramowanie, którego używam": "Software I use",
-    "Rejestratory": "Recorders",
     "Mikrofony": "Microphones",
     "Inne": "Other",
     "Dźwięk w filmie": "Sound for film",
@@ -112,6 +102,9 @@ window.I18N = (function () {
     "mastering": "Mastering",
     "W trakcie": "In progress",
     "Telefon": "Phone",
+    "Wybrane prace z opisem i zdjęciami.": "Selected work, with notes and images.",
+    "Programy i sprzęt, na których pracuję przy nagraniach.": "The software and gear I use for recordings.",
+    "Napisz albo znajdź mnie w sieci.": "Write, or find me online.",
   };
 
   const KEEP = new Set([
@@ -125,9 +118,6 @@ window.I18N = (function () {
     "E-mail",
     "Reaper",
     "FL Studio",
-    "DaVinci Resolve",
-    "MuseScore",
-    "Studio pod Lupą",
   ]);
 
   function lang() {

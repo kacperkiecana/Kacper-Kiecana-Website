@@ -604,6 +604,17 @@ class Handler(SimpleHTTPRequestHandler):
                 if path.startswith("zdjecia/") and ".." not in path and path not in cleaned:
                     cleaned.append(path)
             profil["zdjecia"] = cleaned
+        podpisy = payload.get("podpisy", {})
+        if podpisy is None:
+            payload["podpisy"] = {"portfolio": "", "sprzet": "", "kontakt": ""}
+        elif not isinstance(podpisy, dict):
+            raise ValueError("Podpisy podstron muszą być obiektem.")
+        else:
+            payload["podpisy"] = {
+                "portfolio": clean_text(podpisy.get("portfolio")),
+                "sprzet": clean_text(podpisy.get("sprzet")),
+                "kontakt": clean_text(podpisy.get("kontakt")),
+            }
         kontakt = payload["kontakt"]
         if not isinstance(kontakt, dict):
             raise ValueError("Kontakt musi być obiektem.")

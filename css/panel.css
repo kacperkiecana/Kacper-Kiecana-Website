@@ -342,7 +342,7 @@ select {
 
 .upload input { margin-top: 8px; }
 
-.form-actions { display: flex; gap: 12px; }
+.form-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 .stack-list {
   display: grid;
@@ -357,6 +357,37 @@ select {
   align-items: end;
 }
 
+.role-item {
+  grid-template-columns: auto 1fr 1fr auto;
+  padding: 8px;
+  border: 1px solid transparent;
+}
+
+.role-item.is-dragging {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.role-item.is-over {
+  border-color: var(--accent);
+}
+
+.role-drag {
+  align-self: end;
+  min-width: 42px;
+  height: 46px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--muted);
+  cursor: grab;
+  touch-action: none;
+  letter-spacing: -0.2em;
+}
+
+.role-drag:active {
+  cursor: grabbing;
+}
+
 .link-item {
   display: grid;
   grid-template-columns: 1fr auto;
@@ -369,6 +400,15 @@ select {
   .creator-item,
   .link-item {
     grid-template-columns: 1fr;
+  }
+
+  .role-item {
+    grid-template-columns: auto 1fr;
+  }
+
+  .role-item label,
+  .role-item .danger {
+    grid-column: 2;
   }
 }
 
