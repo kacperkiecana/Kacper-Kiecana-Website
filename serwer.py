@@ -17,6 +17,8 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
+from generuj_html import generate
+
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "dane" / "tresc.json"
 SECRET = ROOT / "dane" / "panel-sekret.json"
@@ -370,8 +372,12 @@ class Handler(SimpleHTTPRequestHandler):
             payload = self.read_json()
             self.validate(payload)
             write_data(payload)
+            generate(payload)
         except ValueError as error:
             self.send_json(400, {"blad": str(error)})
+            return
+        except OSError:
+            self.send_json(500, {"blad": "Zapisano treść, ale nie udało się zapisać jej do HTML-a."})
             return
         self.send_json(200, {"ok": True})
 
@@ -676,6 +682,10 @@ def main() -> None:
     PROJECTS.mkdir(exist_ok=True)
     START_PHOTOS.mkdir(exist_ok=True)
     DATA.parent.mkdir(exist_ok=True)
+    try:
+        generate()
+    except (OSError, ValueError, json.JSONDecodeError) as error:
+        say("Nie udało się zapisać treści do HTML-a: " + str(error))
     if not host_is_local(HOST) and not password_is_set():
         say("Najpierw ustaw hasło panelu lokalnie, potem uruchom serwer w internecie.")
         raise SystemExit(1)

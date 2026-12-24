@@ -598,7 +598,7 @@
 
     const link = document.createElement("a");
     link.className = "project-preview reveal";
-    link.href = "projekt.html?id=" + encodeURIComponent(project.id);
+    link.href = "prace/" + encodeURIComponent(project.id) + ".html";
     const media = document.createElement("span");
     media.className = "project-media";
     const images = projectMedia(project);
@@ -631,7 +631,7 @@
   }
 
   async function renderProjectPage(root, id) {
-    const projectId = new URLSearchParams(location.search).get("id");
+    const projectId = root.getAttribute("data-project-id") || new URLSearchParams(location.search).get("id");
     const project = projekty.find((item) => item.id === projectId);
     root.replaceChildren();
     if (!project) {
