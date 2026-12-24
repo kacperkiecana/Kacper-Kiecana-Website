@@ -102,9 +102,6 @@ window.I18N = (function () {
     "mastering": "Mastering",
     "W trakcie": "In progress",
     "Telefon": "Phone",
-    "Wybrane prace z opisem i zdjęciami.": "Selected work, with notes and images.",
-    "Programy i sprzęt, na których pracuję przy nagraniach.": "The software and gear I use for recordings.",
-    "Napisz albo znajdź mnie w sieci.": "Write, or find me online.",
   };
 
   const KEEP = new Set([

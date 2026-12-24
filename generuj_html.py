@@ -14,6 +14,11 @@ PAGES = ROOT / "prace"
 SITE = "https://kacperkiecana.github.io"
 MARK_START = "<!-- tresc:{name} -->"
 MARK_END = "<!-- /tresc:{name} -->"
+ICON_LINKS = """    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48" />
+    <link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />"""
 
 
 def esc(value) -> str:
@@ -268,7 +273,11 @@ def project_page(project: dict, name: str) -> str:
     <meta name="description" content="{esc(description[:240])}" />
     <link rel="canonical" href="{SITE}/prace/{esc(project.get("id") or "")}.html" />
     <base href="../" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48" />
+    <link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="stylesheet" href="css/fonts.css" />
     <link rel="stylesheet" href="css/site.css" />
   </head>
@@ -335,8 +344,18 @@ def ensure_markers() -> None:
             write_text(path, text)
 
 
+def ensure_icons(page: str) -> str:
+    if 'href="favicon.ico"' in page:
+        return page
+    return page.replace(
+        '    <link rel="icon" href="favicon.svg" type="image/svg+xml" />',
+        ICON_LINKS,
+        1,
+    )
+
+
 def update_page(path: Path, data: dict) -> None:
-    page = path.read_text(encoding="utf-8")
+    page = ensure_icons(path.read_text(encoding="utf-8"))
     profil = data.get("profil") if isinstance(data.get("profil"), dict) else {}
     podpisy = data.get("podpisy") if isinstance(data.get("podpisy"), dict) else {}
     projekty = data.get("projekty") if isinstance(data.get("projekty"), list) else []
