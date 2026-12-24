@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Panel — Kacper Kiecana</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/panel.css" />
+  </head>
+  <body class="is-login">
+    <section class="login" id="login-screen">
+      <p class="side-kicker">Panel</p>
+      <h1>Kacper Kiecana</h1>
+      <p class="hint" id="login-lead">Zaloguj się, żeby edytować stronę.</p>
+      <form id="login-form" class="login-form">
+        <label id="login-current-wrap" hidden>Obecne hasło <input id="login-current" type="password" autocomplete="current-password" /></label>
+        <label>Hasło <input id="login-password" type="password" autocomplete="current-password" minlength="10" required /></label>
+        <label id="login-repeat-wrap" hidden>Powtórz hasło <input id="login-repeat" type="password" autocomplete="new-password" minlength="10" /></label>
+        <p class="login-error" id="login-error" role="alert"></p>
+        <button type="submit" class="save" id="login-submit">Zaloguj się</button>
+        <button type="button" class="ghost" id="login-cancel" hidden>Wróć do panelu</button>
+      </form>
+    </section>
+
+    <div class="panel-shell" id="panel-shell" hidden>
+    <aside class="side">
+      <p class="side-kicker">Panel</p>
+      <h1>Kacper Kiecana</h1>
+      <nav>
+        <button type="button" data-view="start" class="is-on">Strona główna</button>
+        <button type="button" data-view="kontakt">Kontakt</button>
+        <button type="button" data-view="sprzet">Oprogramowanie i sprzęt</button>
+        <button type="button" data-view="portfolio">Portfolio</button>
+      </nav>
+      <a class="preview" href="index.html" target="_blank" rel="noopener">Zobacz stronę</a>
+      <button type="button" class="ghost side-action" id="show-password">Zmień hasło</button>
+      <button type="button" class="ghost side-action" id="logout">Wyloguj się</button>
+    </aside>
+
+    <main>
+      <header class="bar">
+        <div>
+          <p class="eyebrow" id="view-kicker">Strona główna</p>
+          <h2 id="view-title">Teksty na starcie</h2>
+        </div>
+        <p class="status" id="status" role="status"></p>
+      </header>
+
+      <section class="view" data-panel="start">
+        <label>Imię i nazwisko <input id="imie" /></label>
+        <label>Miasto <input id="miasto" /></label>
+        <label>Rola <input id="rola" /></label>
+        <div class="editor-field">
+          <p class="field-label">Zdanie pod nazwiskiem</p>
+          <div class="editor">
+            <div class="editor-bar" data-editor-bar>
+              <button type="button" data-cmd="bold" title="Pogrubienie">B</button>
+              <button type="button" data-cmd="italic" title="Kursywa"><i>I</i></button>
+              <button type="button" data-cmd="underline" title="Podkreślenie"><u>U</u></button>
+              <button type="button" data-cmd="formatBlock" data-value="h2" title="Nagłówek">Nagłówek</button>
+              <button type="button" data-cmd="formatBlock" data-value="p" title="Akapit">Akapit</button>
+              <button type="button" data-cmd="insertUnorderedList" title="Lista">Lista</button>
+            </div>
+            <div class="editor-area" id="lead" contenteditable="true"></div>
+          </div>
+        </div>
+        <div class="editor-field">
+          <p class="field-label">O mnie</p>
+          <div class="editor">
+            <div class="editor-bar" data-editor-bar>
+              <button type="button" data-cmd="bold" title="Pogrubienie">B</button>
+              <button type="button" data-cmd="italic" title="Kursywa"><i>I</i></button>
+              <button type="button" data-cmd="underline" title="Podkreślenie"><u>U</u></button>
+              <button type="button" data-cmd="formatBlock" data-value="h2" title="Nagłówek">Nagłówek</button>
+              <button type="button" data-cmd="formatBlock" data-value="p" title="Akapit">Akapit</button>
+              <button type="button" data-cmd="insertUnorderedList" title="Lista">Lista</button>
+            </div>
+            <div class="editor-area tall" id="o-mnie" contenteditable="true"></div>
+          </div>
+        </div>
+        <div class="editor-field">
+          <p class="field-label">Zdjęcia na górze strony</p>
+          <p class="hint">Dodaj jedno albo kilka zdjęć. Jeśli będzie ich kilka, na stronie będą się zmieniać co 3 sekundy.</p>
+          <div id="start-photo-list" class="photo-list"></div>
+          <label class="upload">Dodaj zdjęcia <input id="start-photos" type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple /></label>
+        </div>
+        <button type="button" class="save" data-save>Zapisz stronę główną</button>
+      </section>
+
+      <section class="view" data-panel="kontakt" hidden>
+        <p class="hint">Dodaj dowolne pozycje: mail, telefon, LinkedIn, Instagram, SoundCloud albo inną stronę. Puste pozycje nie pojawią się na stronie.</p>
+        <div id="kontakt-list"></div>
+        <button type="button" class="ghost" id="add-contact">Dodaj pozycję</button>
+        <button type="button" class="save" data-save>Zapisz kontakt</button>
+      </section>
+
+      <section class="view" data-panel="sprzet" hidden>
+        <div id="sprzet-list"></div>
+        <button type="button" class="ghost" id="add-group">Dodaj grupę</button>
+        <button type="button" class="save" data-save>Zapisz sprzęt</button>
+      </section>
+
+      <section class="view" data-panel="portfolio" hidden>
+        <div class="tab-editor">
+          <div id="tab-list" class="tab-list"></div>
+          <div class="tab-actions">
+            <input id="tab-name" placeholder="Nazwa nowej zakładki" />
+            <button type="button" class="save" id="add-tab">Dodaj zakładkę</button>
+          </div>
+          <div class="tab-actions" id="tab-manage" hidden>
+            <input id="tab-rename" />
+            <button type="button" class="ghost" id="rename-tab">Zmień nazwę</button>
+            <button type="button" class="danger" id="delete-tab">Usuń zakładkę</button>
+          </div>
+        </div>
+        <div class="portfolio-layout">
+          <div>
+            <button type="button" class="save" id="add-project">Dodaj projekt</button>
+            <div id="project-list" class="project-list"></div>
+          </div>
+          <form id="project-form" class="project-form" hidden>
+            <label>Zakładka
+              <select id="zakladka"></select>
+            </label>
+            <label class="check"><input id="przypiety" type="checkbox" /> Pokaż na stronie głównej (najwyżej 3)</label>
+            <div id="pin-swap" class="pin-swap" hidden>
+              <p>Na stronie głównej są już przypięte 3 projekty. Wybierz, który z nich zamienić na ten projekt.</p>
+              <div id="pin-swap-list" class="pin-swap-list"></div>
+              <button type="button" class="ghost" id="pin-swap-cancel">Anuluj</button>
+            </div>
+            <label>Tytuł <input id="tytul" required /></label>
+            <div class="editor-field">
+              <p class="field-label">Opis</p>
+              <div class="editor">
+                <div class="editor-bar" data-editor-bar>
+                  <button type="button" data-cmd="bold" title="Pogrubienie">B</button>
+                  <button type="button" data-cmd="italic" title="Kursywa"><i>I</i></button>
+                  <button type="button" data-cmd="underline" title="Podkreślenie"><u>U</u></button>
+                  <button type="button" data-cmd="formatBlock" data-value="h2" title="Nagłówek">Nagłówek</button>
+                  <button type="button" data-cmd="formatBlock" data-value="p" title="Akapit">Akapit</button>
+                  <button type="button" data-cmd="insertUnorderedList" title="Lista">Lista</button>
+                </div>
+                <div class="editor-area tall" id="opis" contenteditable="true"></div>
+              </div>
+            </div>
+            <div class="editor-field">
+              <p class="field-label">Mój udział w projekcie</p>
+              <p class="hint">Jeśli tę rolę wykonywałeś z kimś jeszcze, dopisz te osoby obok. Na stronie pojawi się dopisek „wspólnie z”, żeby było jasne, że one też to robiły.</p>
+              <div id="role-list" class="stack-list"></div>
+              <button type="button" class="ghost" id="add-role">Dodaj rolę</button>
+            </div>
+            <div class="editor-field">
+              <p class="field-label">Inne osoby w projekcie</p>
+              <p class="hint">Wypisz pozostałych twórców, na przykład reżysera, scenarzystę albo operatora.</p>
+              <div id="creator-list" class="stack-list"></div>
+              <button type="button" class="ghost" id="add-creator">Dodaj osobę</button>
+            </div>
+            <label>Data wykonania projektu <input id="data" placeholder="np. marzec 2025" /></label>
+            <label>Miejsce projektu <input id="miejsce" placeholder="np. Kraków" /></label>
+            <div class="editor-field">
+              <p class="field-label">Sprawdź</p>
+              <p class="hint">Dodaj linki do SoundCloud, Spotify, YouTube albo innych miejsc. Możesz dodać kilka.</p>
+              <div id="link-list" class="stack-list"></div>
+              <button type="button" class="ghost" id="add-link">Dodaj link</button>
+            </div>
+            <div>
+              <p class="field-label">Zdjęcia i filmy</p>
+              <div id="photo-list" class="photo-list"></div>
+              <label class="upload">Dodaj zdjęcia albo filmy <input id="photos" type="file" accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm,video/quicktime" multiple /></label>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="save">Zapisz projekt</button>
+              <button type="button" class="danger" id="delete-project">Usuń projekt</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    </div>
+
+    <script src="js/format.js"></script>
+    <script src="js/panel.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oprogramowanie i sprzęt — Kacper Kiecana</title>
+    <meta name="description" content="Oprogramowanie i sprzęt, na których pracuje Kacper Kiecana." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script>
+      document.documentElement.lang = localStorage.getItem("jezyk") === "en" ? "en" : "pl";
+    </script>
+  </head>
+  <body data-title-pl="Oprogramowanie i sprzęt — Kacper Kiecana" data-title-en="Software and gear — Kacper Kiecana">
+    <header class="top">
+      <a class="brand" href="index.html" data-name>Kacper Kiecana</a>
+      <div class="top-end">
+        <nav data-i18n-aria="nav.label" aria-label="Strona">
+          <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+          <a href="sprzet.html" aria-current="page" data-i18n="nav.gear">Oprogramowanie i sprzęt</a>
+          <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+        </nav>
+        <div class="lang" role="group" data-i18n-aria="lang.label" aria-label="Język">
+          <button type="button" data-set-lang="pl" aria-pressed="true">PL</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page page-wide">
+      <p class="eyebrow" data-i18n="gear.eyebrow">Warsztat</p>
+      <h1 data-i18n="gear.title">Oprogramowanie i sprzęt</h1>
+      <p class="page-lead" data-i18n="gear.lead">Programy i sprzęt, na których pracuję przy nagraniach.</p>
+      <div class="gear" data-sprzet></div>
+    </main>
+
+    <footer class="foot">
+      <span data-name>Kacper Kiecana</span>
+      <a data-mail href="mailto:kiekacper@gmail.com">kiekacper@gmail.com</a>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/site.js"></script>
+    <script src="js/motion.js"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+.DS_Store
+dane/serwer.log
+dane/panel-sekret.json
+dane/panel-sekret.json.tmp
+__pycache__/

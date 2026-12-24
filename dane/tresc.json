@@ -1,0 +1,422 @@
+{
+  "profil": {
+    "imie": "Kacper Kiecana",
+    "miasto": "Kraków",
+    "rola": "Reżyser dźwięku, Realizator nagrań, Inżynier miksu i masteringu, Kompozytor, Pianista",
+    "lead": "<p>Cześć! Nazywam się Kacper i jestem reżyserem dźwięku. Głównie zajmuję się realizacją nagrań muzycznych, a także miksem oraz masteringiem. Ponadto tworzę dźwięk do filmów i gier, do których również komponuję muzykę.</p>",
+    "oMnie": [
+      "<p>Aktualnie jestem studentem<b> III roku studiów licencjackich na kierunku Kompozycja i teoria muzyki ze specjalizacją reżyseria dźwięku</b> na Akademii Muzycznej im. Krzysztofa Pendereckiego w Krakowie.</p><p>Od 4 lat jestem członkiem <b>koła naukowego AGH Code Industry</b>, w którym zajmuję się tworzeniem oraz implementacją dźwięku oraz muzyki do gier komputerowych.</p><p>Również, od ponad roku, należę do <b>Koła Muzyki Filmowej </b>funkcjonującego na Akademii Muzycznej im. Krzysztofa Pendereckiego w Krakowie, gdzie zajmuję się realizacją nagrań koncertów muzyki filmowej oraz organizacją studyjnych sesji nagraniowych oraz realizacją nagrań muzyki skomponowanej przez kompozytorów będących również członkami koła.</p>"
+    ],
+    "zdjecia": [
+      "zdjecia/IMG_7357.png"
+    ]
+  },
+  "kontakt": {
+    "pozycje": [
+      {
+        "id": "kontakt-email",
+        "typ": "email",
+        "etykieta": "E-mail",
+        "wartosc": "kiekacper@gmail.com"
+      },
+      {
+        "id": "kontakt-telefon",
+        "typ": "telefon",
+        "etykieta": "Telefon",
+        "wartosc": "+48794141157"
+      },
+      {
+        "id": "kontakt-linkedin",
+        "typ": "linkedin",
+        "etykieta": "LinkedIn",
+        "wartosc": "https://www.linkedin.com/in/kacper-kiecana-57489923a/"
+      },
+      {
+        "id": "kontakt-instagram",
+        "typ": "instagram",
+        "etykieta": "Instagram",
+        "wartosc": "https://www.instagram.com/kkiecana_/"
+      },
+      {
+        "id": "kontakt-soundcloud",
+        "typ": "soundcloud",
+        "etykieta": "SoundCloud",
+        "wartosc": "https://soundcloud.com/kacperkiecana"
+      }
+    ]
+  },
+  "sprzet": [
+    {
+      "grupa": "Oprogramowanie, w którym pracuję",
+      "pozycje": [
+        "Pro Tools",
+        "MixBus",
+        "Logic Pro",
+        "Reaper",
+        "FL Studio",
+        "Wwise",
+        "Unity"
+      ]
+    },
+    {
+      "grupa": "Rejestratory i interfejs audio",
+      "pozycje": [
+        "Zoom F8n Pro x1",
+        "Zoom H6 x1",
+        "Focusrite Scarlett 2i2 3rd gen x1"
+      ]
+    },
+    {
+      "grupa": "Mikrofony",
+      "pozycje": [
+        "Sennheiser MKE 600 x1",
+        "Lewitt LCT 040 Match x2",
+        "Behringer C-2 x2",
+        "Shure SM57 x1",
+        "Audio Technica AT2020 x1",
+        "Sennheiser ME2 x1"
+      ]
+    },
+    {
+      "grupa": "Inne",
+      "pozycje": [
+        "Zestaw mikroportów (TX + RX) Sennheiser G3 x1",
+        "Tyczka mikrofonowa RODE BoomPole x1",
+        "System przeciwwietrzny koszowy RODE Blimp MkII x1"
+      ]
+    },
+    {
+      "grupa": "Odsłuch",
+      "pozycje": [
+        "Słuchawki Audio-Technica ATH-M50xBT2 x1,",
+        "Słuchawki Beyerdynamic DT990 Pro 250Ω x1,",
+        "Słuchawki AKG K240 Studio x1,",
+        "Monitory odsłuchowe Kali LP6 para x1"
+      ]
+    },
+    {
+      "grupa": "Zasilanie",
+      "pozycje": [
+        "Bateria V-Mount SmallRig VB99 SE x1"
+      ]
+    }
+  ],
+  "zakladki": [
+    {
+      "id": "zakladka-projekty",
+      "nazwa": "Dźwięk w filmie"
+    },
+    {
+      "id": "zakladka-1798071430860",
+      "nazwa": "Dźwięk w grach"
+    },
+    {
+      "id": "zakladka-1798071447777",
+      "nazwa": "Realizacje muzyczne"
+    }
+  ],
+  "projekty": [
+    {
+      "id": "projekt-1798078289892",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Film krótkometrażowy \"Romeo Cracks\"",
+      "opis": "<p>Muzyka do filmu krótkometrażowego \"Romeo Cracks\" kompozycji Jeremiego Goraja.</p>",
+      "udzial": "Realizacja nagrań (Miron Gomułka), Mix (Miron Gomułka), Mastering (Miron Gomułka)",
+      "role": [
+        {
+          "rola": "Realizacja nagrań",
+          "inni": "Miron Gomułka"
+        },
+        {
+          "rola": "Mix",
+          "inni": "Miron Gomułka"
+        },
+        {
+          "rola": "Mastering",
+          "inni": "Miron Gomułka"
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Kompozytor",
+          "osoba": "Jeremi Goraj"
+        },
+        {
+          "rola": "Fortepian",
+          "osoba": "Jeremi Goraj"
+        },
+        {
+          "rola": "Perkusja",
+          "osoba": "Beniamin Gleń"
+        },
+        {
+          "rola": "Kontrabas",
+          "osoba": "Alicja Kopeć"
+        }
+      ],
+      "data": "maj 2026",
+      "miejsce": "Kraków, Studio A12 ,AMKP",
+      "link": "https://open.spotify.com/intl-pl/album/4CaqNLq4OcMu6Sma1tKkgT?si=ms6wqnpXSn2e-8PYauUWDQ",
+      "linki": [
+        "https://open.spotify.com/intl-pl/album/4CaqNLq4OcMu6Sma1tKkgT?si=ms6wqnpXSn2e-8PYauUWDQ"
+      ],
+      "zdjecia": [
+        "projekty/projekt-1798078289892/ROMEO-CRACKS.png"
+      ],
+      "przypiety": true
+    },
+    {
+      "id": "projekt-1798075401562",
+      "zakladka": "zakladka-1798071430860",
+      "tytul": "Gra komputerowa \"Borrowed Paws\"",
+      "opis": "<p><strong>Gatunek</strong> — zagadko-skradanka z małymi, otwartymi poziomami i kilkoma sposobami na rozegranie napadu</p><p><strong>Silnik</strong> — Godot 4.7 - GDScript</p><p><strong>Klimat</strong> — bajkowy kryminał w nocnej makiecie z malowanego drewna, filcu itp.</p><p><strong>O grze</strong> — Gracz gra szopem, który potrafi <strong>przejmować ciała innych zwierząt</strong>. Obserwujesz patrole, podsłuchujesz rozmowy, a potem kombinujesz, jak ukraść łup. Gatunek zwierzęcia daje ci konkretne zdolności, takie jak wspinaczka czy szarża, a rola decyduje, gdzie możesz wejść i jakie prośby zabrzmią wiarygodnie. Każdy napad ma własną obsadę. <strong>Szop i kot</strong>, twój wspólnik, są stałymi bohaterami.</p><p><br>\n<strong>Główne mechaniki:</strong><br></p><ul><li><strong>Rutyny NPC</strong> — mieszkańcy chodzą własnymi trasami, rozmawiają i wykonują swoje obowiązki. Możesz ich obserwować, żeby znaleźć moment, w którym dwie postacie się miną albo strażnik odejdzie od pilnowanego miejsca.</li><li><strong>Przejmowanie ciał</strong> — podchodzisz do zwierzaka i przejmujesz nad nim kontrolę. Możesz wtedy użyć jego zdolności i uprawnień. Poprzednie ciało zostawiasz w miejscu, w którym je opuściłeś.</li><li><strong>Rozkazy</strong> — przed zmianą ciała możesz dać postaci jedno zadanie. Ma podejść i zaczekać, dostarczyć przedmiot albo zająć kogoś rozmową. Widzisz cel i trasę. Pomocnik rusza, gdy oddasz mu kontrolę, a ty możesz w tym czasie działać innym ciałem. Ponowne przejęcie przerywa zadanie.</li><li><strong>Dialogi</strong> — pytaniem możesz zdobyć informację, a prośbą wpłynąć na zachowanie NPC. Ta sama prośba może skłonić strażnika do odejścia z posterunku albo wzbudzić jego podejrzenia. Liczy się to, kto z nim rozmawia, co już widział i czy trwa alarm.</li></ul>\n<strong>Straż pamięta, kogo widziała przy kradzieży.</strong> Możesz schować łup, za osłoną zmienić ciało i zostawić pościg przy poprzednim sprawcy. Jeśli ktoś zobaczy przejęcie albo zauważy zdobycz w twoich łapach, nowa postać też może zostać rozpoznana. Alarm dalej trwa, więc czasem trzeba szukać bocznego wyjścia. <strong>Łup trzeba fizycznie przenieść lub przekazać</strong>, a na koniec odzyskać ciało szopa i dostarczyć zdobycz kotu.<br><br><p>\nMiędzy napadami wracasz do <strong>kryjówki kota</strong>. Na mapie masz kilka skoków do wyboru, a <strong>niektóre łupy dają tropy do kolejnych</strong>. Czasem znak na odzyskanym przedmiocie prowadzi do nowego miejsca, a wpis w skradzionej księdze odsłania kawałek historii. Sam wybierasz, za którym tropem pójść, więc kolejność napadów i odkrywania fabuły może się różnić.<strong><br></strong></p><p><strong>Przed skokiem wybierasz, w czym kot ma ci pomóc.</strong> Możesz poprosić go o jedną wskazówkę, na przykład o porę dostawy, albo zlecić mu przygotowanie czegoś na miejscu. Może podrzucić pustą skrzynię do fortelu lub umówić się z tobą na odbiór przy bocznym wyjściu.</p><p><i>Opis gry stworzony przez Miłosza Kospina.</i></p>",
+      "udzial": "Reżyser dźwięku, Kompozytor",
+      "data": "W trakcie",
+      "miejsce": "Kraków",
+      "link": "",
+      "zdjecia": [
+        "projekty/projekt-1798075401562/Dzik-i-wiewiorka-przy-pochodniach.png",
+        "projekty/projekt-1798075401562/Kot-i-szop-przy-pochodniach.png",
+        "projekty/projekt-1798075401562/Rzeka-w-hubie.png"
+      ],
+      "przypiety": false,
+      "role": [
+        {
+          "rola": "Reżyser dźwięku",
+          "inni": ""
+        },
+        {
+          "rola": "Kompozytor",
+          "inni": ""
+        }
+      ],
+      "tworcy": [],
+      "linki": []
+    },
+    {
+      "id": "projekt-1798071629106",
+      "zakladka": "zakladka-1798071430860",
+      "tytul": "Gra komputerowa \"kkmm\"",
+      "opis": "<b>Gatunek</b>: Souls-like",
+      "udzial": "Reżyser dźwięku, Kompozytor",
+      "data": "W trakcie",
+      "miejsce": "Kraków",
+      "link": "",
+      "zdjecia": [
+        "projekty/projekt-1798071629106/2.png",
+        "projekty/projekt-1798071629106/3.png",
+        "projekty/projekt-1798071629106/1.png"
+      ],
+      "przypiety": true,
+      "role": [
+        {
+          "rola": "Reżyser dźwięku",
+          "inni": ""
+        },
+        {
+          "rola": "Kompozytor",
+          "inni": ""
+        }
+      ],
+      "tworcy": [],
+      "linki": []
+    },
+    {
+      "id": "projekt-1798071486082",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Film krótkometrażowy \"Stupor\"",
+      "opis": "<p>Muzyka do filmu krótkometrażowego \"Stupor\" kompozycji Wojciecha Szarego oraz Bartosza Sowy.</p>",
+      "udzial": "Realizacja nagrań (Miron Gomułka), Mix, Mastering",
+      "data": "marzec/kwiecień 2026",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "https://on.soundcloud.com/GSNdPHVBJULZrFaNpV",
+      "zdjecia": [
+        "projekty/projekt-1798071486082/stupor.png"
+      ],
+      "przypiety": true,
+      "role": [
+        {
+          "rola": "Realizacja nagrań",
+          "inni": "Miron Gomułka"
+        },
+        {
+          "rola": "Mix",
+          "inni": ""
+        },
+        {
+          "rola": "Mastering",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Kompozytor",
+          "osoba": "Wojciech Szary, Bartosz Sowa"
+        },
+        {
+          "rola": "Fortepian",
+          "osoba": "Karolina Kaczówka"
+        },
+        {
+          "rola": "Flet 1",
+          "osoba": "Anna Naróg"
+        },
+        {
+          "rola": "Flet 2",
+          "osoba": "Jakub Sroka"
+        }
+      ],
+      "linki": [
+        "https://on.soundcloud.com/GSNdPHVBJULZrFaNpV",
+        "https://www.youtube.com/watch?v=YKIF4TuGcUw&list=RDYKIF4TuGcUw&start_radio=1"
+      ]
+    },
+    {
+      "id": "projekt-1798070879163",
+      "zakladka": "zakladka-projekty",
+      "tytul": "Film krótkometrażowy \"Martwy punkt\"",
+      "opis": "<p>Krótkometrażowy film w reżyserii oraz scenariuszu Mateusza Durowskiego.</p>",
+      "udzial": "Dźwięk na planie",
+      "data": "październik 2026",
+      "miejsce": "",
+      "link": "",
+      "zdjecia": [],
+      "przypiety": false,
+      "role": [
+        {
+          "rola": "Dźwięk na planie",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Reżyser",
+          "osoba": "Mateusz Durowski"
+        },
+        {
+          "rola": "Scenariusz",
+          "osoba": "Mateusz Durowski"
+        },
+        {
+          "rola": "Autor zdjęć",
+          "osoba": "Franciszek Smaż"
+        },
+        {
+          "rola": "Aktorzy",
+          "osoba": "Michalina Zgaińska"
+        },
+        {
+          "rola": "Kierownik produkcji",
+          "osoba": "Gabriel Morgado Gomes"
+        },
+        {
+          "rola": "Kostiumy",
+          "osoba": "Jana Walocha, Marcelina Garbacz"
+        },
+        {
+          "rola": "Konceptualista kostiumów",
+          "osoba": "Julia Tłuczek"
+        },
+        {
+          "rola": "Charakteryzacja",
+          "osoba": "Patrycja Rajtar"
+        },
+        {
+          "rola": "Asystent reżysera / script",
+          "osoba": "Karolina Dorosz"
+        },
+        {
+          "rola": "Montaż",
+          "osoba": "Mateusz Durowski"
+        },
+        {
+          "rola": "Asystent Kamery / ostrzyciel",
+          "osoba": "Aleksander Drozd"
+        },
+        {
+          "rola": "Światło",
+          "osoba": "Kacper Wosik, Jakub Kazusek"
+        },
+        {
+          "rola": "Muzyka",
+          "osoba": "Łukasz Szymański"
+        },
+        {
+          "rola": "Klaps",
+          "osoba": "Szymon Siedlarz"
+        },
+        {
+          "rola": "Montaż dźwięku",
+          "osoba": "Jakub Olender"
+        }
+      ],
+      "linki": []
+    },
+    {
+      "id": "projekt-1798070815967",
+      "zakladka": "zakladka-projekty",
+      "tytul": "Serial \"Blue Foyer\"",
+      "opis": "<p>6-odcinkowy miniserial w reżyserii oraz scenariuszu Jana Zielosko i Julii Soczyńskiej.</p>",
+      "udzial": "Dźwięk na planie",
+      "data": "grudzień 2026",
+      "miejsce": "Katowice",
+      "link": "",
+      "zdjecia": [],
+      "przypiety": false,
+      "role": [
+        {
+          "rola": "Dźwięk na planie",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Reżyser",
+          "osoba": "Jan Zielosko, Julia Soczyńska"
+        },
+        {
+          "rola": "Scenariusz",
+          "osoba": "Jan Zielosko, Julia Soczyńska"
+        },
+        {
+          "rola": "Autor zdjęć",
+          "osoba": "Jan Zielosko"
+        }
+      ],
+      "linki": []
+    },
+    {
+      "id": "projekt-1798070631675",
+      "zakladka": "zakladka-projekty",
+      "tytul": "Film krótkometrażowy \"Serdusko\"",
+      "opis": "<p>Krótkometrażowy film w reżyserii oraz scenariuszu Filipa Zaręby.</p>",
+      "udzial": "Dźwięk na planie (Zachariasz Zalewski, Tosia Krajewska)",
+      "data": "sierpień/wrzesień 2026",
+      "miejsce": "",
+      "link": "",
+      "zdjecia": [],
+      "przypiety": false,
+      "role": [
+        {
+          "rola": "Dźwięk na planie",
+          "inni": "Zachariasz Zalewski, Tosia Krajewska"
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Reżyser",
+          "osoba": "Filip Zaręba"
+        },
+        {
+          "rola": "Scenariusz",
+          "osoba": "Filip Zaręba"
+        },
+        {
+          "rola": "Autor zdjęć",
+          "osoba": "Krzysztof Grzybczyk"
+        }
+      ],
+      "linki": []
+    }
+  ]
+}

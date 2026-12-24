@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — Kacper Kiecana</title>
+    <meta name="description" content="Portfolio Kacpra Kiecany." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script>
+      document.documentElement.lang = localStorage.getItem("jezyk") === "en" ? "en" : "pl";
+    </script>
+  </head>
+  <body data-title-pl="Portfolio — Kacper Kiecana" data-title-en="Portfolio — Kacper Kiecana">
+    <header class="top">
+      <a class="brand" href="index.html" data-name>Kacper Kiecana</a>
+      <div class="top-end">
+        <nav data-i18n-aria="nav.label" aria-label="Strona">
+          <a href="portfolio.html" aria-current="page" data-i18n="nav.portfolio">Portfolio</a>
+          <a href="sprzet.html" data-i18n="nav.gear">Oprogramowanie i sprzęt</a>
+          <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+        </nav>
+        <div class="lang" role="group" data-i18n-aria="lang.label" aria-label="Język">
+          <button type="button" data-set-lang="pl" aria-pressed="true">PL</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page page-wide">
+      <p class="eyebrow" data-i18n="portfolio.eyebrow">Realizacje</p>
+      <h1 data-i18n="portfolio.title">Portfolio</h1>
+      <p class="page-lead" data-i18n="portfolio.lead">Wybrane prace z opisem i zdjęciami.</p>
+      <div class="portfolio-tabs" data-zakladki></div>
+      <div class="portfolio-tools" data-portfolio-tools>
+        <label>
+          <span data-i18n="portfolio.role">Rola</span>
+          <select data-filtr-rola></select>
+        </label>
+        <label>
+          <span data-i18n="portfolio.sort">Sortowanie</span>
+          <select data-sortowanie>
+            <option value="najnowsze" data-i18n="portfolio.newest">Od najnowszych</option>
+            <option value="najstarsze" data-i18n="portfolio.oldest">Od najstarszych</option>
+          </select>
+        </label>
+      </div>
+      <div class="projects" data-projekty></div>
+    </main>
+
+    <footer class="foot">
+      <span data-name>Kacper Kiecana</span>
+      <a data-mail href="mailto:kiekacper@gmail.com">kiekacper@gmail.com</a>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/site.js"></script>
+    <script src="js/motion.js"></script>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kacper Kiecana</title>
+    <meta name="description" content="Kacper Kiecana — reżyseria dźwięku. Kraków." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script>
+      document.documentElement.lang = localStorage.getItem("jezyk") === "en" ? "en" : "pl";
+    </script>
+  </head>
+  <body class="home" data-title-pl="Kacper Kiecana" data-title-en="Kacper Kiecana">
+    <header class="top">
+      <a class="brand" href="index.html" data-name>Kacper Kiecana</a>
+      <div class="top-end">
+        <nav data-i18n-aria="nav.label" aria-label="Strona">
+          <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+          <a href="#sprzet" data-i18n="nav.gear">Oprogramowanie i sprzęt</a>
+          <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+        </nav>
+        <div class="lang" role="group" data-i18n-aria="lang.label" aria-label="Język">
+          <button type="button" data-set-lang="pl" aria-pressed="true">PL</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-gallery" data-hero-zdjecia hidden></div>
+        <div class="hero-wave" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow" data-eyebrow>Reżyseria dźwięku · Kraków</p>
+          <h1 data-name>Kacper Kiecana</h1>
+          <div class="lead rich-text" data-lead>
+            Nagrywam, aranżuję i układam dźwięk. Gram na fortepianie i perkusji.
+          </div>
+          <p class="actions">
+            <a class="btn" href="#portfolio" data-i18n="home.portfolio">Portfolio</a>
+            <a class="textlink" href="#kontakt" data-i18n="home.write">Napisz</a>
+          </p>
+          <span class="hero-line" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="band reveal" id="o-mnie">
+        <div>
+          <h2 data-i18n="home.about">O mnie</h2>
+        </div>
+        <div class="rich-text" data-about>
+          <p>
+            Gram w zespole Studio pod Lupą i w orkiestrze dętej. Zajmuję się
+            nagraniem, aranżacją, reżyserią dźwięku i montażem.
+          </p>
+          <p>Osobno pracuję przy instalacjach sanitarnych.</p>
+        </div>
+      </section>
+
+      <section class="home-section" id="portfolio">
+        <div class="home-section-head">
+          <div>
+            <h2 data-i18n="nav.portfolio">Portfolio</h2>
+          </div>
+          <a class="more-link" href="portfolio.html">
+            <span class="more-link-sr" data-i18n="home.more">Czytaj więcej</span>
+            <span class="more-link-label" aria-hidden="true">Czytaj więcej</span>
+          </a>
+        </div>
+        <div class="projects" data-wyroznione></div>
+      </section>
+
+      <section class="home-section home-section-alt" id="sprzet">
+        <div class="home-section-head">
+          <div>
+            <h2 data-i18n="nav.gear">Oprogramowanie i sprzęt</h2>
+          </div>
+          <a class="more-link" href="sprzet.html">
+            <span class="more-link-sr" data-i18n="home.more">Czytaj więcej</span>
+            <span class="more-link-label" aria-hidden="true">Czytaj więcej</span>
+          </a>
+        </div>
+        <div class="gear gear-preview" data-sprzet-skrot></div>
+      </section>
+
+      <section class="home-section" id="kontakt">
+        <div class="home-section-head">
+          <div>
+            <h2 data-i18n="nav.contact">Kontakt</h2>
+          </div>
+        </div>
+        <div class="contact-stack" data-kontakt-skrot></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span data-name>Kacper Kiecana</span>
+      <a data-mail href="mailto:kiekacper@gmail.com">kiekacper@gmail.com</a>
+    </footer>
+
+    <script src="js/format.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/site.js"></script>
+    <script src="js/motion.js"></script>
+  </body>
+</html>
