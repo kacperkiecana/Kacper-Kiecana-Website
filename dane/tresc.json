@@ -120,6 +120,336 @@
   ],
   "projekty": [
     {
+      "id": "projekt-1798131219067",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Sesja nagraniowa zespołu jazzowego",
+      "opis": "",
+      "udzial": "Asystent realizatora nagrania",
+      "role": [
+        {
+          "rola": "Asystent realizatora nagrania",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Mix",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Mastering",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Wokal",
+          "osoba": "Weronika Pajor"
+        }
+      ],
+      "data": "listopad 2026",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798131109884",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Sesja nagraniowa zespołu jazzowego",
+      "opis": "",
+      "udzial": "Asystent realizatora nagrania",
+      "role": [
+        {
+          "rola": "Asystent realizatora nagrania",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Mix",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Mastering",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Wokal",
+          "osoba": "Weronika Pajor"
+        }
+      ],
+      "data": "czerwiec 2026",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798131057626",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Analogowa sesja nagraniowa (Projekt uczelniany) - zespół Duende",
+      "opis": "",
+      "udzial": "Asystent realizatora nagrania",
+      "role": [
+        {
+          "rola": "Asystent realizatora nagrania",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "osoba": "Miron Gomułka, Olga Król"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "osoba": "Miron Gomułka, Olga Król"
+        },
+        {
+          "rola": "Mix",
+          "osoba": "Miron Gomułka, Olga Król"
+        },
+        {
+          "rola": "Mastering",
+          "osoba": "Miron Gomułka, Olga Król"
+        }
+      ],
+      "data": "Styczeń 2025",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798130990117",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Analogowa sesja nagraniowa (Projekt uczelniany) - zespół Jawa",
+      "opis": "",
+      "udzial": "Asystent realizatora nagrania",
+      "role": [
+        {
+          "rola": "Asystent realizatora nagrania",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Mix",
+          "osoba": "Jakub Kacysz"
+        },
+        {
+          "rola": "Mastering",
+          "osoba": "Jakub Kacysz"
+        }
+      ],
+      "data": "Styczeń 2025",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798130921769",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Analogowa sesja nagraniowa (Projekt uczelniany) - zespół jazzowy",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku, Realizacja nagrania, Mix, Mastering",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": ""
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": ""
+        },
+        {
+          "rola": "Mix",
+          "inni": ""
+        },
+        {
+          "rola": "Mastering",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Asystent realizatora nagrania",
+          "osoba": "Jakub Kacysz"
+        }
+      ],
+      "data": "Styczeń 2025",
+      "miejsce": "Kraków, Studio A12, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798130796077",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Koncert Koła Kompozytorów 2026",
+      "opis": "",
+      "udzial": "Realizacja nagrania",
+      "role": [
+        {
+          "rola": "Realizacja nagrania",
+          "inni": ""
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "osoba": "Józef Bobula, Magdalena Signus"
+        }
+      ],
+      "data": "kwiecień 2026",
+      "miejsce": "Kraków, Sala Kameralna im. Profesora Marka Stachowskiego, AMKP",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798130615068",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Recital dyplomowy Maciej Bernasia i Joanny Kosiby",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku (Józeg Bobula, Olga Król), Realizacja nagrania (Józef Bobula), Mix (Olga Król), Mastering (Olga Król)",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": "Józeg Bobula, Olga Król"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": "Józef Bobula"
+        },
+        {
+          "rola": "Mix",
+          "inni": "Olga Król"
+        },
+        {
+          "rola": "Mastering",
+          "inni": "Olga Król"
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Dyrygent",
+          "osoba": "Maciej Bernaś, Joanna Kosiba"
+        },
+        {
+          "rola": "Chór",
+          "osoba": "Chór projektowy"
+        }
+      ],
+      "data": "czerwiec 2025",
+      "miejsce": "Kraków",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798130535788",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Konstruktywne Dysonanse - Recital dyplomowy kompozytorów 2026",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku (Olga Król), Realizacja nagrania, Sceniczny (Olga Król), Mix, Mastering",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": "Olga Król"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": ""
+        },
+        {
+          "rola": "Sceniczny",
+          "inni": "Olga Król"
+        },
+        {
+          "rola": "Mix",
+          "inni": ""
+        },
+        {
+          "rola": "Mastering",
+          "inni": ""
+        }
+      ],
+      "tworcy": [],
+      "data": "lipiec 2026",
+      "miejsce": "Kraków, Sala Koncertowa im. Krystyny Moszumańskiej-Nazar AMKP",
+      "link": "https://www.youtube.com/watch?v=YVw5vnxMOxk",
+      "linki": [
+        "https://www.youtube.com/watch?v=YVw5vnxMOxk"
+      ],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
+      "id": "projekt-1798130476542",
+      "zakladka": "zakladka-1798071447777",
+      "tytul": "Recital Dyplomowy Tomasza Tabora",
+      "opis": "",
+      "udzial": "Reżyseria dźwięku (Olga Król), Realizacja nagrania (Olga Król)",
+      "role": [
+        {
+          "rola": "Reżyseria dźwięku",
+          "inni": "Olga Król"
+        },
+        {
+          "rola": "Realizacja nagrania",
+          "inni": "Olga Król"
+        }
+      ],
+      "tworcy": [
+        {
+          "rola": "Mix",
+          "osoba": "Olga Król"
+        },
+        {
+          "rola": "Mastering",
+          "osoba": "Olga Król"
+        }
+      ],
+      "data": "maj 2026",
+      "miejsce": "Kraków",
+      "link": "",
+      "linki": [],
+      "zdjecia": [],
+      "przypiety": false
+    },
+    {
       "id": "projekt-1798130107054",
       "zakladka": "zakladka-1798071447777",
       "tytul": "Studyjne nagranie zespołu jazzowego",
@@ -299,7 +629,7 @@
       "zakladka": "zakladka-1798071447777",
       "tytul": "Koncert symfoniczny Koła Muzyki Filmowej 2026",
       "opis": "",
-      "udzial": "Realizacja nagrania (Studenci Reżyserii dźwięku AMKP), Mix (Studenci Reżyserii dźwięku AMKP), Mastering (Studenci Reżyserii dźwięku AMKP)",
+      "udzial": "Realizacja nagrania (Studenci Reżyserii dźwięku AMKP), Mix (Studenci Reżyserii dźwięku AMKP), Mastering (Studenci Reżyserii dźwięku AMKP), Sceniczny (Studenci Reżyserii dźwięku AMKP)",
       "role": [
         {
           "rola": "Realizacja nagrania",
@@ -311,6 +641,10 @@
         },
         {
           "rola": "Mastering",
+          "inni": "Studenci Reżyserii dźwięku AMKP"
+        },
+        {
+          "rola": "Sceniczny",
           "inni": "Studenci Reżyserii dźwięku AMKP"
         }
       ],
@@ -327,7 +661,7 @@
       "zakladka": "zakladka-1798071447777",
       "tytul": "Koncert symfoniczny Koła Muzyki Filmowej 2025",
       "opis": "",
-      "udzial": "Realizacja nagrania (Studenci Reżyserii dźwięku AMKP), Mix (Studenci Reżyserii dźwięku AMKP), Mastering (Studenci Reżyserii dźwięku AMKP)",
+      "udzial": "Realizacja nagrania (Studenci Reżyserii dźwięku AMKP), Mix (Studenci Reżyserii dźwięku AMKP), Mastering (Studenci Reżyserii dźwięku AMKP), Sceniczny (Studenci Reżyserii dźwięku AMKP)",
       "role": [
         {
           "rola": "Realizacja nagrania",
@@ -339,6 +673,10 @@
         },
         {
           "rola": "Mastering",
+          "inni": "Studenci Reżyserii dźwięku AMKP"
+        },
+        {
+          "rola": "Sceniczny",
           "inni": "Studenci Reżyserii dźwięku AMKP"
         }
       ],

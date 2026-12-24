@@ -357,22 +357,25 @@ select {
   align-items: end;
 }
 
-.role-item {
+.role-item,
+.creator-item {
   grid-template-columns: auto 1fr 1fr auto;
   padding: 8px;
   border: 1px solid transparent;
 }
 
-.role-item.is-dragging {
+.role-item.is-dragging,
+.creator-item.is-dragging {
   opacity: 0.55;
   pointer-events: none;
 }
 
-.role-item.is-over {
+.role-item.is-over,
+.creator-item.is-over {
   border-color: var(--accent);
 }
 
-.role-drag {
+.row-drag {
   align-self: end;
   min-width: 42px;
   height: 46px;
@@ -384,7 +387,7 @@ select {
   letter-spacing: -0.2em;
 }
 
-.role-drag:active {
+.row-drag:active {
   cursor: grabbing;
 }
 
@@ -402,12 +405,15 @@ select {
     grid-template-columns: 1fr;
   }
 
-  .role-item {
+  .role-item,
+  .creator-item {
     grid-template-columns: auto 1fr;
   }
 
   .role-item label,
-  .role-item .danger {
+  .role-item .danger,
+  .creator-item label,
+  .creator-item .danger {
     grid-column: 2;
   }
 }

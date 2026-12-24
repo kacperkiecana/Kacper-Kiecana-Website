@@ -875,7 +875,7 @@
       const box = document.createElement("div");
       box.className = "role-item";
       box.innerHTML = `
-        <button type="button" class="role-drag" aria-label="Przeciągnij, żeby zmienić kolejność">⋮⋮</button>
+        <button type="button" class="row-drag" aria-label="Przeciągnij, żeby zmienić kolejność">⋮⋮</button>
         <label>Rola <input data-role placeholder="np. Reżyser dźwięku" /></label>
         <label>Osoby, które też to robiły <input data-role-others placeholder="np. Jan Kowalski, Anna Nowak" /></label>
         <button type="button" class="danger">Usuń</button>
@@ -890,27 +890,27 @@
       });
       root.append(box);
     });
-    bindRoleDrag(root);
+    bindListDrag(root, ".role-item");
   }
 
-  function bindRoleDrag(root) {
+  function bindListDrag(root, itemSelector) {
     let dragItem = null;
-    root.querySelectorAll(".role-drag").forEach((handle) => {
+    root.querySelectorAll(".row-drag").forEach((handle) => {
       handle.addEventListener("pointerdown", (event) => {
         if (event.button !== 0) return;
         event.preventDefault();
-        dragItem = handle.closest(".role-item");
+        dragItem = handle.closest(itemSelector);
         dragItem.classList.add("is-dragging");
         handle.setPointerCapture(event.pointerId);
       });
       handle.addEventListener("pointermove", (event) => {
         if (!dragItem) return;
         const over = document.elementFromPoint(event.clientX, event.clientY);
-        const target = over && over.closest("#role-list .role-item");
-        root.querySelectorAll(".role-item").forEach((item) => {
-          item.classList.toggle("is-over", Boolean(target && item === target && item !== dragItem));
+        const target = over && over.closest(itemSelector);
+        root.querySelectorAll(itemSelector).forEach((item) => {
+          item.classList.toggle("is-over", Boolean(target && item === target && item !== dragItem && root.contains(target)));
         });
-        if (!target || target === dragItem) return;
+        if (!target || target === dragItem || !root.contains(target)) return;
         const rect = target.getBoundingClientRect();
         const before = event.clientY < rect.top + rect.height / 2;
         root.insertBefore(dragItem, before ? target : target.nextSibling);
@@ -918,7 +918,7 @@
       const finish = () => {
         if (!dragItem) return;
         dragItem.classList.remove("is-dragging");
-        root.querySelectorAll(".role-item").forEach((item) => item.classList.remove("is-over"));
+        root.querySelectorAll(itemSelector).forEach((item) => item.classList.remove("is-over"));
         dragItem = null;
         const project = currentProject();
         if (project) readProjectForm(project);
@@ -935,19 +935,21 @@
       const box = document.createElement("div");
       box.className = "creator-item";
       box.innerHTML = `
+        <button type="button" class="row-drag" aria-label="Przeciągnij, żeby zmienić kolejność">⋮⋮</button>
         <label>Funkcja <input data-creator-role placeholder="np. Reżyser" /></label>
         <label>Imię i nazwisko <input data-creator-name /></label>
         <button type="button" class="danger">Usuń</button>
       `;
       box.querySelector("[data-creator-role]").value = item.rola || "";
       box.querySelector("[data-creator-name]").value = item.osoba || "";
-      box.querySelector("button").addEventListener("click", () => {
+      box.querySelector(".danger").addEventListener("click", () => {
         readProjectForm(project);
         project.tworcy.splice(index, 1);
         renderCreators(project);
       });
       root.append(box);
     });
+    bindListDrag(root, ".creator-item");
   }
 
   function renderLinks(project) {
